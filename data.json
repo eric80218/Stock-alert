@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-11 14:22:07",
+  "updated_at": "2026-12-11 15:45:03",
   "macro": {
     "TSM": {
       "price": 324.26,
       "chg_pct": -4.73
     },
     "NQ_F": {
-      "price": 25760.25,
-      "chg_pct": -0.98
+      "price": 25797.75,
+      "chg_pct": -0.84
     },
     "ES_F": {
-      "price": 7018.5,
-      "chg_pct": -0.49
+      "price": 7016.75,
+      "chg_pct": -0.51
     },
     "GOLD": {
-      "price": 3667.9,
-      "chg_pct": -2.08
+      "price": 3702.6,
+      "chg_pct": -1.15
     },
     "VIX": {
       "price": 26.23,
@@ -26,8 +26,8 @@
       "chg_pct": -0.16
     },
     "DXY": {
-      "price": 105.61,
-      "chg_pct": -0.05
+      "price": 105.41,
+      "chg_pct": -0.25
     }
   },
   "summary": {
