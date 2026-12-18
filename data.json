@@ -1,33 +1,33 @@
 {
-  "updated_at": "2026-12-18 13:41:19",
+  "updated_at": "2026-12-18 16:32:20",
   "macro": {
     "TSM": {
       "price": 357.07,
       "chg_pct": 7.1
     },
     "NQ_F": {
-      "price": 27390.5,
-      "chg_pct": 0.02
+      "price": 27483.75,
+      "chg_pct": 0.36
     },
     "ES_F": {
-      "price": 7225.0,
-      "chg_pct": 0.4
+      "price": 7230.75,
+      "chg_pct": 0.48
     },
     "GOLD": {
-      "price": 3693.7,
-      "chg_pct": -1.1
+      "price": 3687.6,
+      "chg_pct": -1.26
     },
     "VIX": {
-      "price": 20.38,
-      "chg_pct": -14.26
+      "price": 21.18,
+      "chg_pct": 3.93
     },
     "TNX": {
       "price": 4.97,
       "chg_pct": 1.55
     },
     "DXY": {
-      "price": 105.93,
-      "chg_pct": -0.11
+      "price": 106.1,
+      "chg_pct": 0.05
     }
   },
   "summary": {
@@ -35,10 +35,10 @@
     "usd_cost": 24602.3656104,
     "usd_pnl": -771.636298399997,
     "usd_pnl_pct": -3.1364313116044746,
-    "twd_val": 184465.11,
+    "twd_val": 184625.8,
     "twd_cost": 182020.45,
-    "twd_pnl": 2444.6599999999744,
-    "twd_pnl_pct": 1.343068869459434
+    "twd_pnl": 2605.3499999999767,
+    "twd_pnl_pct": 1.4313501587321515
   },
   "is_gold_panic": false,
   "stocks": [
@@ -76,18 +76,18 @@
       "shares": 1569.0,
       "cost_price": 15.81,
       "curr_symbol": "NT$",
-      "price": 13.19,
+      "price": 13.2,
       "ma20": 13.48,
-      "rsi": 44.4,
+      "rsi": 44.5,
       "atr": 0.49,
       "atr_pct": 3.7,
       "score": 1.2,
-      "diff_pct": -19.327217125382273,
+      "diff_pct": -19.26605504587157,
       "signal_badge": "🟢 逢低加碼",
       "badge_color": "#34D399",
       "header_color": "#065F46",
-      "action_advice": "⚠️ [大盤偏空] 買進降級為少量試單\n【性價比佳】回測支撐有守可分批承接。防守支撐 NT$11.47。",
-      "stop_loss": 11.47,
+      "action_advice": "⚠️ [大盤偏空] 買進降級為少量試單\n【性價比佳】回測支撐有守可分批承接。防守支撐 NT$11.48。",
+      "stop_loss": 11.48,
       "rr_ratio": 1.8,
       "dynamic_fair": 16.35,
       "val_source": "120MA長線成長錨點",
@@ -102,19 +102,19 @@
       "shares": 60.0,
       "cost_price": 245.5,
       "curr_symbol": "NT$",
-      "price": 219.5,
-      "ma20": 216.57,
-      "rsi": 42.7,
-      "atr": 6.96,
-      "atr_pct": 3.2,
+      "price": 222.5,
+      "ma20": 216.72,
+      "rsi": 45.7,
+      "atr": 7.0,
+      "atr_pct": 3.1,
       "score": 1.2,
-      "diff_pct": -35.42218299499852,
+      "diff_pct": -34.53957046190055,
       "signal_badge": "🟢 逢低加碼",
       "badge_color": "#34D399",
       "header_color": "#065F46",
       "action_advice": "⚠️ [大盤偏空] 買進降級為少量試單\n【性價比佳】回測支撐有守可分批承接。防守支撐 NT$201.0。",
       "stop_loss": 201.0,
-      "rr_ratio": 6.5,
+      "rr_ratio": 5.5,
       "dynamic_fair": 339.9,
       "val_source": "法人目標共識",
       "is_stop_loss_breached": false,
@@ -128,19 +128,19 @@
       "shares": 8.0,
       "cost_price": 2191.25,
       "curr_symbol": "NT$",
-      "price": 2120.0,
-      "ma20": 2143.78,
-      "rsi": 35.9,
+      "price": 2125.0,
+      "ma20": 2144.03,
+      "rsi": 36.5,
       "atr": 69.53,
       "atr_pct": 3.3,
       "score": 1.2,
-      "diff_pct": -38.06077640232448,
+      "diff_pct": -37.91469332780166,
       "signal_badge": "🟢 逢低加碼",
       "badge_color": "#34D399",
       "header_color": "#065F46",
-      "action_advice": "⚠️ [大盤偏空] 買進降級為少量試單\n【性價比佳】回測支撐有守可分批承接。防守支撐 NT$1876.64。",
-      "stop_loss": 1876.64,
-      "rr_ratio": 5.4,
+      "action_advice": "⚠️ [大盤偏空] 買進降級為少量試單\n【性價比佳】回測支撐有守可分批承接。防守支撐 NT$1881.64。",
+      "stop_loss": 1881.64,
+      "rr_ratio": 5.3,
       "dynamic_fair": 3422.71,
       "val_source": "法人目標共識",
       "is_stop_loss_breached": false,
@@ -154,20 +154,20 @@
       "shares": 50.0,
       "cost_price": 144.0,
       "curr_symbol": "NT$",
-      "price": 178.0,
-      "ma20": 166.7,
-      "rsi": 80.7,
+      "price": 176.5,
+      "ma20": 166.62,
+      "rsi": 76.7,
       "atr": 3.68,
       "atr_pct": 2.1,
       "score": 0.5,
-      "diff_pct": 12.37373737373737,
+      "diff_pct": 11.907177276185646,
       "signal_badge": "⚪ 觀望續抱",
       "badge_color": "#94A3B8",
       "header_color": "#1E293B",
       "action_advice": "【核心底倉長抱】豁免短線洗盤，長線續抱等待低接買點。",
-      "stop_loss": 165.12,
+      "stop_loss": 163.62,
       "rr_ratio": null,
-      "dynamic_fair": 158.4,
+      "dynamic_fair": 157.72,
       "val_source": "殖利率×半年線浮動",
       "is_stop_loss_breached": false,
       "is_extreme_crash": false
